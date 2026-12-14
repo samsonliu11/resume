@@ -1,0 +1,112 @@
+% Resume template by Jake Gutierrez (https://github.com/jakegut/resume)
+% Based on https://github.com/sb2nov/resume; MIT License.
+% Adapted for Junrong (Samson) Liu. See LICENSE for template terms.
+% Public portfolio edition: contact via LinkedIn.
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\hypersetup{pdftitle={Junrong (Samson) Liu - AI Engineering Resume},pdfauthor={Junrong (Samson) Liu}}
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Junrong (Samson) Liu} \\ \vspace{1pt}
+    \small Edmonton, AB, Canada $|$
+    \href{https://www.linkedin.com/in/samsonliu/}{\underline{linkedin.com/in/samsonliu}} $|$
+    \href{https://github.com/samsonliu11}{\underline{github.com/samsonliu11}}
+\end{center}
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading{University of Alberta}{Edmonton, AB}{BSc (Honors) in Computing Science, Artificial Intelligence}{Expected June 2030}
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{Jev-BAH} $|$ \emph{AI Agent Routing \& Benchmarking}}{\small\href{https://github.com/samsonliu11/Jev-BAH}{\underline{github.com/samsonliu11/Jev-BAH}}}
+  \resumeItemListStart
+    \resumeItem{Co-developed a Python framework for budget-aware LLM agent skill selection using BM25, dense vector retrieval and reciprocal rank fusion to rank 20 candidates per task.}
+    \resumeItem{Used an agreement-based routing policy to invoke Jev only when lexical and dense retrieval disagreed on the top-ranked skill.}
+    \resumeItem{Reduced online Jev invocations by 34.7\% across 1,000 SkillRet tasks, achieving 76.9\% top-choice accuracy versus 77.1\% for the always-invoke baseline.}
+    \resumeItem{Project includes reproducible evaluations, latency and cost tracking, SQLite budget accounting, automated tests and remote Linux execution over SSH.}
+  \resumeItemListEnd
+  \resumeProjectHeading{\textbf{PyTorch-AI} $|$ \emph{Deep Learning \& Algorithm Engineering}}{\small\href{https://github.com/samsonliu11/PyTorch-AI}{\underline{github.com/samsonliu11/PyTorch-AI}}}
+  \resumeItemListStart
+    \resumeItem{Built CIFAR-10 CNNs with residual connections, batch normalization and dropout; integrated live webcam inference using PyTorch and OpenCV.}
+    \resumeItem{Wrote an experimental GPT-2 fine-tuning pipeline with Hugging Face Transformers, custom dataset preprocessing, GPT-2 tokenization, Adam and multi-worker data loading.}
+    \resumeItem{Implemented A* pathfinding and recursive DFS maze generation using sets, dictionaries, thread synchronization and execution-time measurement.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Certification}
+\resumeSubHeadingListStart
+  \resumeSubheading{Microsoft Certified: Azure AI Engineer Associate}{June 2024 -- June 2027}{Microsoft Azure}{}
+\resumeSubHeadingListEnd
+
+\section{Leadership \& Awards}
+\resumeSubHeadingListStart
+  \resumeSubheading{Computer Club President}{}{Ernest Manning High School}{Calgary, AB}
+  \resumeItemListStart
+    \resumeItem{Led the computer club for three consecutive years.}
+  \resumeItemListEnd
+  \resumeSubheading{4th Place, Web Design and Development}{}{Alberta provincial competition}{}
+  \resumeItemListStart
+    \resumeItem{Represented Ernest Manning High School.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Programming}{: Python, C++, Java, PHP} \\
+    \textbf{Deep Learning}{: PyTorch, OpenCV, CNNs, residual networks, GPT-2, Hugging Face Transformers} \\
+    \textbf{Algorithms}{: A*, DFS, data structures, BM25, reciprocal rank fusion, adaptive routing} \\
+    \textbf{AI \& Systems}{: LLMs, RAG, model evaluation, benchmarking, multithreading, multiprocessing} \\
+    \textbf{Tools \& Platforms}{: Linux, macOS, SSH, Git, GitHub, Microsoft Azure, SQLite, MySQL, HTML}
+  }}
+\end{itemize}
+\section{Languages}
+\begin{itemize}[leftmargin=0.15in,label={}]
+  \small\item Fluent in English, Mandarin and Cantonese
+\end{itemize}
+\end{document}
