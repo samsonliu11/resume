@@ -9,8 +9,10 @@ Interested in AI agents, machine learning engineering, and AI systems.
 
 ## Selected projects
 
-- [Jev-BAH](https://github.com/samsonliu11/Jev-BAH) — budget-aware AI agent skill routing and benchmarking.
-- [PyTorch-AI](https://github.com/samsonliu11/PyTorch-AI) — deep learning and algorithm engineering.
+- [Jev-BAH](https://github.com/samsonliu11/Jev-BAH) — budget-aware LLM agent skill routing with hybrid retrieval and reproducible benchmarks.
+- [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) — merged upstream fixes [#9011](https://github.com/vllm-project/semantic-router/pull/9011), [#9055](https://github.com/vllm-project/semantic-router/pull/9055) and [#9246](https://github.com/vllm-project/semantic-router/pull/9246), plus an independent [CI regression investigation](https://github.com/samsonliu11/vllm-semantic-router-ci-investigation).
+- [TypeScript Static Analysis](https://github.com/samsonliu11/typescript-void-static-analysis) — independent research on type-aware analysis of `void` usage: [technical report](https://github.com/samsonliu11/typescript-void-static-analysis/blob/main/report/technical-report.pdf) and proposed implementation in typescript-eslint [#13433](https://github.com/typescript-eslint/typescript-eslint/pull/13433) (open).
+- [PyTorch-AI](https://github.com/samsonliu11/PyTorch-AI) — residual CNNs, real-time webcam inference and GPT-2 fine-tuning.
 
 ## Build locally
 

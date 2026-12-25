@@ -63,18 +63,24 @@
 
 \section{Projects}
 \resumeSubHeadingListStart
-  \resumeProjectHeading{\textbf{Jev-BAH} $|$ \emph{AI Agent Routing \& Benchmarking}}{\small\href{https://github.com/samsonliu11/Jev-BAH}{\underline{github.com/samsonliu11/Jev-BAH}}}
+  \resumeProjectHeading{\textbf{Jev-BAH} $|$ \emph{LLM Agent Routing, Python}}{\small\href{https://github.com/samsonliu11/Jev-BAH}{\underline{github.com/samsonliu11/Jev-BAH}}}
   \resumeItemListStart
-    \resumeItem{Co-developed a Python framework for budget-aware LLM agent skill selection using BM25, dense vector retrieval and reciprocal rank fusion to rank 20 candidates per task.}
-    \resumeItem{Used an agreement-based routing policy to invoke Jev only when lexical and dense retrieval disagreed on the top-ranked skill.}
-    \resumeItem{Reduced online Jev invocations by 34.7\% across 1,000 SkillRet tasks, achieving 76.9\% top-choice accuracy versus 77.1\% for the always-invoke baseline.}
-    \resumeItem{Project includes reproducible evaluations, latency and cost tracking, SQLite budget accounting, automated tests and remote Linux execution over SSH.}
+    \resumeItem{Co-developed a Python skill router combining BM25 and MiniLM embeddings through reciprocal rank fusion, invoking the Jev model only when the two retrievers disagreed on the top-ranked skill.}
+    \resumeItem{Reduced Jev calls by 34.7\% across 1,000 SkillRet tasks while achieving 76.9\% top-1 accuracy against a 77.1\% always-invoke baseline.}
   \resumeItemListEnd
-  \resumeProjectHeading{\textbf{PyTorch-AI} $|$ \emph{Deep Learning \& Algorithm Engineering}}{\small\href{https://github.com/samsonliu11/PyTorch-AI}{\underline{github.com/samsonliu11/PyTorch-AI}}}
+  \resumeProjectHeading{\textbf{vLLM Semantic Router} $|$ \emph{Open Source, Go and TypeScript}}{\small PRs \href{https://github.com/vllm-project/semantic-router/pull/9011}{\underline{\#9011}}, \href{https://github.com/vllm-project/semantic-router/pull/9055}{\underline{\#9055}}, \href{https://github.com/vllm-project/semantic-router/pull/9246}{\underline{\#9246}} $|$ \href{https://github.com/samsonliu11/vllm-semantic-router-ci-investigation}{\underline{CI Investigation}}}
   \resumeItemListStart
-    \resumeItem{Built CIFAR-10 CNNs with residual connections, batch normalization and dropout; integrated live webcam inference using PyTorch and OpenCV.}
-    \resumeItem{Wrote an experimental GPT-2 fine-tuning pipeline with Hugging Face Transformers, custom dataset preprocessing, GPT-2 tokenization, Adam and multi-worker data loading.}
-    \resumeItem{Implemented A* pathfinding and recursive DFS maze generation using sets, dictionaries, thread synchronization and execution-time measurement.}
+    \resumeItem{Contributed three merged fixes that preserve model metadata across DSL round trips, retain per-response finish reasons in aggregated output, and correct block detection in the dashboard DSL editor.}
+    \resumeItem{Isolated a CI regression to a 24-hour query window that excluded historical test fixtures; validated an independent test-only patch with 20 consecutive passes on each of two revisions.}
+  \resumeItemListEnd
+  \resumeProjectHeading{\textbf{TypeScript Static Analysis} $|$ \emph{Independent Research}}{\small\href{https://github.com/samsonliu11/typescript-void-static-analysis/blob/main/report/technical-report.pdf}{\underline{Technical Report}} $|$ \href{https://github.com/typescript-eslint/typescript-eslint/pull/13433}{\underline{PR \#13433}} (open)}
+  \resumeItemListStart
+    \resumeItem{Developed and proposed a type-aware analysis for typescript-eslint, using cached graph traversal to trace generic type parameters across declarations and detect invalid \texttt{void} arguments.}
+    \resumeItem{Raised recall from 32.5\% to 82.9\% and precision from 54.2\% to 100\% on 93 labeled cases; identified all 58 violations across 1,377 real-world usages without false positives.}
+  \resumeItemListEnd
+  \resumeProjectHeading{\textbf{PyTorch-AI} $|$ \emph{Deep Learning, Python}}{\small\href{https://github.com/samsonliu11/PyTorch-AI}{\underline{github.com/samsonliu11/PyTorch-AI}}}
+  \resumeItemListStart
+    \resumeItem{Built residual CNNs for CIFAR-10, integrated real-time webcam inference with OpenCV, and implemented a GPT-2 fine-tuning pipeline using Hugging Face Transformers.}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -98,11 +104,11 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Programming}{: Python, C++, Java, PHP} \\
+    \textbf{Programming}{: Python, C++, TypeScript, Go, Java, PHP} \\
     \textbf{Deep Learning}{: PyTorch, OpenCV, CNNs, residual networks, GPT-2, Hugging Face Transformers} \\
-    \textbf{Algorithms}{: A*, DFS, data structures, BM25, reciprocal rank fusion, adaptive routing} \\
-    \textbf{AI \& Systems}{: LLMs, RAG, model evaluation, benchmarking, multithreading, multiprocessing} \\
-    \textbf{Tools \& Platforms}{: Linux, macOS, SSH, Git, GitHub, Microsoft Azure, SQLite, MySQL, HTML}
+    \textbf{Algorithms}{: graph traversal, static analysis, memoization, A*, DFS, BM25, reciprocal rank fusion} \\
+    \textbf{AI \& Systems}{: LLM agents, RAG, hybrid retrieval, adaptive routing, model evaluation, benchmarking, multithreading} \\
+    \textbf{Tools \& Platforms}{: Linux, macOS, SSH, Git, GitHub Actions, Microsoft Azure, SQLite, MySQL, HTML}
   }}
 \end{itemize}
 \section{Languages}
